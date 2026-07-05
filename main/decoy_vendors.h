@@ -38,6 +38,19 @@ static const vendor_t VENDORS[] = {
     { 0x0087, "vivosmart"   },   // Garmin (band)
     { 0x00E0, NULL          },   // Google (nameless)
     { 0x012D, NULL          },   // Sony (nameless)
+    { 0x038F, "Mi Band"     },   // Xiaomi Inc.
+    { 0x038F, NULL          },   // Xiaomi (nameless band)
+    { 0x03FF, "Withings"    },   // Withings
+    { 0x03FF, NULL          },   // Withings (nameless sensor)
+    { 0x0CC2, "Soundcore"   },   // Anker Innovations (Soundcore brand)
+    { 0x07C9, "Skullcandy"  },   // Skullcandy, Inc.
+    { 0x0494, "Momentum"    },   // Sennheiser (Momentum line)
+    { 0x01DA, "MX Anywhere" },   // Logitech International SA
+    { 0x0171, "Echo Buds"   },   // Amazon.com Services
+    { 0x006B, "Polar H10"   },   // Polar Electro OY
+    { 0x009F, "Suunto 9"    },   // Suunto Oy
+    { 0x0057, "JBL Buds"    },   // Harman International (JBL brand)
+    { 0x0055, "Poly Voyager"},   // Plantronics, Inc.
 };
 
 #define VENDOR_COUNT (sizeof(VENDORS) / sizeof(VENDORS[0]))

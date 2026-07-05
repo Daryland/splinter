@@ -3,6 +3,12 @@
 
 <img width="1625" height="1077" alt="image" src="https://github.com/user-attachments/assets/b2bd80d8-875c-45b5-8e96-a5309474d132" />
 
+PATH="/usr/local/bin:$PATH"
+source ~/esp/esp-idf/export.sh
+cd ~/Desktop/splinter
+idf.py build
+idf.py -p /dev/tty.usbserial-0001 flash monitor
+
 ---
 
 A BLE **privacy / anti-tracking decoy** for the ESP32. It continuously fabricates a
@@ -51,9 +57,17 @@ Requires ESP-IDF v5.4 (installed at `~/esp/esp-idf`).
 cd ~/Projects/splinter
 idf.py set-target esp32            # one-time, generates sdkconfig from sdkconfig.defaults
 idf.py build
-idf.py -p /dev/ttyUSB0 flash monitor
+idf.py -p /dev/tty.usbserial-0001 flash monitor
 ```
 
+To flash the updated firmware:
+```bash
+PATH="/usr/local/bin:$PATH"
+source ~/esp/esp-idf/export.sh
+cd /Users/danjoryland/Desktop/splinter
+idf.py build
+idf.py -p /dev/tty.usbserial-0001 flash monitor
+```
 Flashing needs serial access — your user must be in the `dialout` group
 (`sudo usermod -aG dialout "$USER"`, then open a fresh terminal or run `newgrp dialout`).
 
